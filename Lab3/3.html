@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Positioning & Float</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background: #f4f4f4;
+        }
+
+        /* 1. Fixed Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: #222;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            z-index: 1000;
+        }
+
+        main {
+            margin-top: 100px;
+            padding: 20px;
+        }
+
+        /* Static Position */
+        .static-box {
+            position: static;
+            background: lightblue;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        /* Relative Position */
+        .relative-box {
+            position: relative;
+            top: 15px;
+            left: 30px;
+            background: lightgreen;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        .normal-box {
+            background: lightcoral;
+            padding: 15px;
+            margin: 10px;
+        }
+
+        /* 2. Float Image */
+        .float-image {
+            float: left;
+            width: 150px;
+            height: 120px;
+            object-fit: cover;
+            margin: 5px 15px 10px 0;
+        }
+
+        .float-section {
+            background: white;
+            padding: 20px;
+            overflow: auto;
+        }
+
+        /* 3. Two-column Layout */
+        .container {
+            position: relative;
+            min-height: 300px;
+            background: white;
+            margin-top: 30px;
+            padding: 20px;
+        }
+
+        .sidebar {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 180px;
+            height: 230px;
+            background: #3498db;
+            color: white;
+            padding: 15px;
+            box-sizing: border-box;
+        }
+
+        .content {
+            margin-left: 210px;
+            background: #e8e8e8;
+            padding: 20px;
+            min-height: 190px;
+        }
+
+        /* 4. Sticky Navigation */
+        .sticky-nav {
+            position: sticky;
+            top: 70px;
+            background: orange;
+            padding: 12px;
+            text-align: center;
+            z-index: 10;
+        }
+
+        .extra-content {
+            height: 500px;
+            padding: 20px;
+            background: #ddd;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Fixed Header -->
+    <header>
+        <h2>Advanced CSS Positioning</h2>
+    </header>
+
+    <main>
+
+        <h2>1. Static and Relative Positioning</h2>
+
+        <div class="static-box">
+            Static Position (Default)
+        </div>
+
+        <div class="relative-box">
+            Relative Position (Moved 15px down and 30px right)
+        </div>
+
+        <div class="normal-box">
+            Normal Box - Remains in its original document flow.
+        </div>
+
+        <p>
+            Static elements follow the normal document flow.
+            Relative elements can be moved using top, left,
+            right and bottom while retaining their original space.
+        </p>
+
+        <hr>
+
+        <h2>2. Float Image to the Left</h2>
+
+        <div class="float-section">
+
+            <img
+                class="float-image"
+                src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=400"
+                alt="Beautiful nature landscape"
+            >
+
+            <p>
+                This is an example of the CSS float property.
+                The image is floated to the left, allowing the
+                paragraph text to wrap around the image.
+
+                Float was traditionally used to create layouts
+                and position images alongside text.
+
+                The text automatically flows around the image
+                and continues below it when necessary.
+            </p>
+
+        </div>
+
+        <hr>
+
+        <h2>3. Two-Column Layout</h2>
+
+        <div class="container">
+
+            <aside class="sidebar">
+                <h3>Sidebar</h3>
+                <p>Home</p>
+                <p>About</p>
+                <p>Services</p>
+                <p>Contact</p>
+            </aside>
+
+            <section class="content">
+                <h2>Main Content Area</h2>
+
+                <p>
+                    The sidebar uses position: absolute.
+                    Its parent container uses position: relative.
+                </p>
+
+                <p>
+                    The content area uses a left margin so that
+                    it appears beside the sidebar.
+                </p>
+
+                <p>
+                    The content area can expand horizontally
+                    as the available space changes.
+                </p>
+            </section>
+
+        </div>
+
+        <hr>
+
+        <h2>4. Sticky Navigation</h2>
+
+        <nav class="sticky-nav">
+            Sticky Navigation Bar
+        </nav>
+
+        <div class="extra-content">
+            <h2>Scroll Down to Test Positioning</h2>
+            <p>
+                The fixed header stays visible at the top
+                of the screen while scrolling.
+            </p>
+
+            <p>
+                The sticky navigation also stays near the top
+                when it reaches its specified sticky position.
+            </p>
+
+            <p>Keep scrolling to observe the behavior.</p>
+        </div>
+
+    </main>
+
+</body>
+</html>
