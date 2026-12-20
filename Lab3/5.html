@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Transitions & Animations</title>
+
+    <style>
+
+        /* General Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+            padding: 30px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        /* 1. CSS Transition Button */
+        .transition-btn {
+            background-color: blue;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            cursor: pointer;
+
+            /* Transition Effect */
+            transition: background-color 0.3s ease;
+        }
+
+        /* Hover Effect */
+        .transition-btn:hover {
+            background-color: orange;
+        }
+
+        /* 2. CSS Animation */
+        .rotate-box {
+            width: 100px;
+            height: 100px;
+            background-color: crimson;
+            margin: 50px auto;
+
+            /* Animation */
+            animation: rotate 2s linear infinite;
+        }
+
+        /* Keyframes */
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Transitions & Animations</h1>
+
+    <!-- Transition Button -->
+    <h2>1. Hover Transition</h2>
+
+    <button class="transition-btn">
+        Hover Over Me
+    </button>
+
+    <p>
+        Move your mouse over the button to see
+        the background color change smoothly.
+    </p>
+
+    <hr>
+
+    <!-- Rotating Animation -->
+    <h2>2. Rotating Animation</h2>
+
+    <div class="rotate-box"></div>
+
+    <p>
+        The red box rotates continuously using
+        CSS keyframes.
+    </p>
+
+</body>
+</html>
