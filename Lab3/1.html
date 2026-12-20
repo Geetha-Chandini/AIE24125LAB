@@ -1,0 +1,122 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors and Basic Styling</title>
+
+
+    <style>
+        /* 1.*/
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f6ff;
+            margin: 20px;
+        }
+
+
+        h1 {
+            color: blue;
+            text-align: center;
+        }
+
+
+        p {
+            color: #444;
+            font-size: 16px;
+        }
+
+
+        /* 2.*/
+        #special {
+            color: white;
+            background-color: green;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+
+        /* 3.*/
+        .highlight {
+            color: red;
+            font-weight: bold;
+        }
+
+
+        /* 4.*/
+        a[href*="http"] {
+            color: purple;
+            text-decoration: none;
+        }
+
+
+        /* 5.*/
+        a:hover {
+            color: orange;
+            text-decoration: underline;
+        }
+
+
+        /* 6.*/
+        p::first-letter {
+            color: rgb(255, 153, 0);
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+
+        /* 7. */
+        li:nth-child(even) {
+            background-color: lightblue;
+            padding: 5px;
+        }
+
+
+        /* 8. */
+        h2::before {
+            content: "❀ ";
+            color: rgb(234, 0, 255);
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Selectors and Basic Styling</h1>
+    <h2>Introduction</h2>
+    <p>
+        CSS is used to style HTML elements.
+        Selectors help us target specific elements.
+    </p>
+    <p id="special">
+        This paragraph is styled using an ID selector.
+    </p>
+    <h2>My Favorite Subjects</h2>
+    <ul>
+        <li class="highlight">HTML</li>
+        <li>CSS</li>
+        <li class="highlight">JavaScript</li>
+        <li>Python</li>
+        <li class="highlight">Java</li>
+        <li>C Programming</li>
+    </ul>
+    <h2>Useful Websites</h2>
+    <p>
+        Visit
+        <a href="https://www.google.com">Google</a>
+        for searching.
+    </p>
+    <p>
+        Visit
+        <a href="https://www.wikipedia.org">Wikipedia</a>
+        for information.
+    </p>
+    <h2>Conclusion</h2>
+    <p>
+        CSS makes web pages attractive and beautiful.
+        It provides different ways to style HTML elements.
+    </p>
+
+
+</body>
+</html>
+
+
